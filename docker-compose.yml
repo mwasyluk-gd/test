@@ -1,0 +1,11 @@
+name: remittance-testclient
+
+services:
+  remittance-testclient:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: remittance-testclient
+    ports:
+      - "5174:8080"
+    restart: unless-stopped 
